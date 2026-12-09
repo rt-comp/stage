@@ -1,1 +1,1 @@
-const t=import.meta.url.split("/"),i={dependancies:[[t[t.length-2],"of-menuitem"]]};try{"undefined"==typeof rtlib&&(window.rtlib=await import(`${t.slice(0,-3).join("/")}/modules/rt.mjs`)),rtlib.init(import.meta.url,i)}catch(t){throw console.error(t),t}
+const t=import.meta.url.split("/"),i=t[t.length-2],e={dependancies:[[i,"of-menuitem"],[i,"of-cartitem"]]};try{"undefined"==typeof rtlib&&(window.rtlib=await(import(`${t.slice(0,-3).join("/")}/modules/rt.mjs`))),rtlib.init(import.meta.url,e)}catch(t){throw console.error(t),t}
